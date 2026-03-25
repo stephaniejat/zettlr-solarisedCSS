@@ -1,0 +1,170 @@
+body .main-editor-wrapper .cm-editor .cm-scroller {
+  font-family: NewCMMath-Book, NewCMMath-Regular, serif !important;
+}
+
+ /* Monospace for code blocks/inline */
+body .main-editor-wrapper .cm-editor .cm-monospace,
+body .main-editor-wrapper .cm-editor .cm-formatting-code,
+div.code.code-block-line.cm-line,
+span.cm-inline-code {
+  font-family: "NewCMMono10-Book", monospace !important;
+}
+/*
+================================
+   Core editor background & text
+================================ */
+
+.cm-editor {
+  background-color: #fffff6 !important;
+}
+
+.cm-content {
+  color: #5f748c !important;
+  caret-color: #99CFBB;
+}
+
+.cm-activeLine {
+  background-color: #EBEBDD !important;
+}
+
+.cm-selectionBackground {
+  background-color: rgba(90, 120, 160, 0.35) !important;
+}
+
+/* ================================
+   Headings H1–H6
+   ================================ */
+
+.cm-header-1 {
+  color: #DB6EC5 !important;
+  font-size: 1.8em;
+  font-weight: 700;
+}
+
+.cm-header-2 {
+  color: #8E9C59 !important;
+  font-size: 1.5em;
+  font-weight: 600;
+}
+
+.cm-header-3 {
+  color: #FFCA8A !important;
+  font-size: 1.3em;
+  font-weight: 600;
+}
+
+.cm-header-4 {
+  color: #a8e6cf !important;
+  font-size: 1.15em;
+  font-weight: 600;
+}
+
+.cm-header-5 {
+  color: #C7B8FF !important;
+  font-size: 1.05em;
+  font-weight: 500;
+}
+
+.cm-header-6 {
+  color: #B8DAFF !important;
+  font-size: 1em;
+  font-weight: 500;
+}
+
+/* ================================
+   Emphasis & inline formatting
+   ================================ */
+
+.cm-strong {
+  color: #F7992D !important;
+  font-weight: 700;
+}
+
+.cm-em {
+  color: #C7B0EB !important;
+  font-style: italic;
+}
+
+/* ================================
+   Links
+   ================================ */
+
+.cm-link,
+.cm-url {
+  color: #82aaff !important;
+  text-decoration: underline;
+}
+
+/* ================================
+   Inline code
+   ================================ */
+
+.cm-inline-code {
+  background-color: #DFE6E7 !important;
+  color: #657b83 !important;
+  padding: 0.1em 0.3em;
+  border-radius: 4px;
+  font-family: "Radenes-Regular";
+}
+
+/* ================================
+   Code blocks
+   ================================ */
+
+.cm-codeBlock {
+  background-color: #DFE6E7 !important;
+  color: #657b83 !important;
+  border-left: 4px solid #4ec9b0;
+  padding: 0.6em 0.8em;
+}
+
+/* ================================
+   Blockquotes
+   ================================ */
+
+.cm-quote {
+  color: #8C8C8C !important;
+  font-style: italic;
+  border-left: 4px solid #555555;
+  padding-left: 0.8em;
+}
+
+/* ================================
+   Lists
+   ================================ */
+
+.cm-list {
+  color: #FCA9C4 !important;
+}
+
+/* ================================
+   Horizontal rules
+   ================================ */
+
+.cm-hr {
+  border-top: 1px solid #657B83 !important;
+}
+
+/* ================================
+   Callout markers
+   ================================ */
+
+.cm-line:has-text("NOTE:") {
+  color: #9CD9D3;
+  font-weight: 600;
+}
+
+.cm-line:has-text("DEF:") {
+  color: #64097D;
+  font-weight: 600;
+}
+
+.cm-line:has-text("KEY:") {
+  color: #E83583;
+  font-weight: 700;
+}
+
+.cm-line:has-text("THM:") {
+  color: #60A384;
+  font-weight: 700;
+}
